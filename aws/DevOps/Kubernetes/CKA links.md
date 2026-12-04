@@ -19,6 +19,7 @@ https://kubernetes.io/docs/tasks/tls/managing-tls-in-a-cluster/
 https://kubernetes.io/docs/reference/config-api/kube-proxy-config.v1alpha1/
 https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro/
 https://kubernetes.io/docs/reference/kubectl/generated/kubectl_annotate/
+https://kubernetes.io/blog/2021/04/22/evolving-kubernetes-networking-with-the-gateway-api/
 
 ```
 export KUBECONFIG="${KUBECONFIG}:config-demo:config-demo-2"

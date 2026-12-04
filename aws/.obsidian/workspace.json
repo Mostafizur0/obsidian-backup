@@ -39,14 +39,14 @@
             "id": "65e261139f06eb3c",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "aws/.obsidian/workspace.json",
-                "bFile": "aws/.obsidian/workspace.json",
-                "aRef": ""
+                "file": "DevOps/Kubernetes/Security/kubernetes-networkpolicy-policytypes.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "kubernetes-networkpolicy-policytypes"
             }
           },
           {
@@ -254,6 +254,13 @@
   },
   "active": "65e261139f06eb3c",
   "lastOpenFiles": [
+    "DevOps/Kubernetes/Security/Network policies.md",
+    "DevOps/Kubernetes/Security/kubernetes-networkpolicy-policytypes.md",
+    "DevOps/Kubernetes/Networking/Gateway API.md",
+    "DevOps/Kubernetes/Networking/Ingress.md",
+    "DevOps/Kubernetes/CKA links.md",
+    "DevOps/GitLab/Commands.md",
+    "DevOps/Kubernetes/Helm/Commands.md",
     "DevOps/Interview/DevOps Interview.md",
     "DevOps/Ansible/Interview.md",
     "DevOps/Terraform/Interview.md",
@@ -272,14 +279,7 @@
     "DevOps/Interview/TDD in DevOps.md",
     "DevOps/Interview/production-incident-07-oom-killer.md",
     "DevOps/Interview/prerequisites.md",
-    "DevOps/GitLab/Commands.md",
     "SystemDesign/Resources.md",
-    "SystemDesign/System Design.md",
-    "DevOps/Docker/Docker.md",
-    "DevOps/Terraform/Exam Guide.md",
-    "DevOps/Terraform/MAC Install.md",
-    "DevOps/Terraform/Terraform.md",
-    "DevOps/Kubernetes/Kubernetes.md",
     "DevSecOps/attachments/Pasted image 20261125201237.png",
     "DevSecOps/attachments",
     "DevOps/Kubernetes/Security/attachments/Pasted image 20261120215118.png",
