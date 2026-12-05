@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AgenticAI/Skill.md",
+                "file": "DevOps/Docker/Docker Troubleshooting.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Skill"
+              "title": "Docker Troubleshooting"
             }
           },
           {
@@ -255,6 +255,8 @@
   "active": "65e261139f06eb3c",
   "lastOpenFiles": [
     "DevOps/Docker/Debug.md",
+    "DevOps/Docker/Docker Troubleshooting.md",
+    "DevOps/Docker/Docker.md",
     "AgenticAI/Skill.md",
     "DevOps/Docker/CMD, Entrypoint, Args.md",
     "DevOps/Kubernetes/Security/kubernetes-networkpolicy-policytypes.md",
@@ -278,8 +280,6 @@
     "DevOps/Ansible/Ansible.md",
     "DevOps/AWS/Resources.md",
     "DevOps/AWS/AWS.md",
-    "DevOps/Interview/Tools.md",
-    "DevOps/Interview/TDD in DevOps.md",
     "DevSecOps/attachments/Pasted image 20261125201237.png",
     "DevSecOps/attachments",
     "DevOps/Kubernetes/Security/attachments/Pasted image 20261120215118.png",
