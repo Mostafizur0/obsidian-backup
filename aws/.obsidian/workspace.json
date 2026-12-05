@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps/Kubernetes/Security/kubernetes-networkpolicy-policytypes.md",
+                "file": "AgenticAI/Skill.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "kubernetes-networkpolicy-policytypes"
+              "title": "Skill"
             }
           },
           {
@@ -254,8 +254,11 @@
   },
   "active": "65e261139f06eb3c",
   "lastOpenFiles": [
-    "DevOps/Kubernetes/Security/Network policies.md",
+    "DevOps/Docker/Debug.md",
+    "AgenticAI/Skill.md",
+    "DevOps/Docker/CMD, Entrypoint, Args.md",
     "DevOps/Kubernetes/Security/kubernetes-networkpolicy-policytypes.md",
+    "DevOps/Kubernetes/Security/Network policies.md",
     "DevOps/Kubernetes/Networking/Gateway API.md",
     "DevOps/Kubernetes/Networking/Ingress.md",
     "DevOps/Kubernetes/CKA links.md",
@@ -277,9 +280,6 @@
     "DevOps/AWS/AWS.md",
     "DevOps/Interview/Tools.md",
     "DevOps/Interview/TDD in DevOps.md",
-    "DevOps/Interview/production-incident-07-oom-killer.md",
-    "DevOps/Interview/prerequisites.md",
-    "SystemDesign/Resources.md",
     "DevSecOps/attachments/Pasted image 20261125201237.png",
     "DevSecOps/attachments",
     "DevOps/Kubernetes/Security/attachments/Pasted image 20261120215118.png",
